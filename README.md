@@ -1,6 +1,6 @@
 # Technical Portfolio
 
-I build Telegram bots, API integrations and Godot prototypes.
+I build desktop apps, Telegram bots, API integrations, and Godot prototypes.
 
 This repository collects projects I can show with screenshots and short notes.
 
@@ -10,10 +10,25 @@ This repository collects projects I can show with screenshots and short notes.
 
 | Project | Type | Stack |
 |---|---|---|
+| [**Yakata**](#yakata) | Desktop app | Rust, Dioxus, Tokio, Win32 API |
 | [**AeroNet**](#aeronet) | Telegram bot | Python, Telegram Bot API, Google Sheets API, SQLite |
 | [**Moodcast**](#moodcast) | Telegram bot | Python, Telegram Bot API, aiohttp, Hugging Face, SQLite |
 | [**Freedom in Rot: Prologue**](#freedom-in-rot-prologue) | Published game prototype | Godot 4, GDScript, 3D |
 | [**Incident 21:37**](#incident-2137) | Game prototype | Godot 4, GDScript, 3D |
+
+---
+
+## Yakata
+
+Windows desktop launcher and playtime tracker for visual novels.
+
+The app catalogs local libraries, pulls metadata and covers from VNDB, tracks playtime across child processes and wrappers via Win32 API, and supports Discord Rich Presence.
+
+<p>
+  <img src="https://raw.githubusercontent.com/DamianEhrenburg/yakata/main/assets/screenshot.png" alt="Yakata desktop library demo" width="90%">
+</p>
+
+Repository: https://github.com/DamianEhrenburg/yakata
 
 ---
 
@@ -77,9 +92,11 @@ The current build includes apartment and street scenes, interactable objects, ta
 
 Some screenshots show Russian-language interfaces because the projects were designed for Russian-speaking users.
 
-Some game screenshots include third-party assets. In Incident 21:37, the apartment scene uses House Interior | PSX Asset Pack by McPato, and the street scene uses PSX Style Urban Stacked Pack by valsekamerplant. Scene setup, interaction logic, UI, game flow, lighting and Godot implementation are my work.
+Yakata is based on kakera by enotan.
 
-For Freedom in Rot: Prologue, third-party assets, music and sound effects are credited inside the game.
+Some game screenshots include third-party assets. In Incident 21:37, the apartment scene uses House Interior | PSX Asset Pack by McPato, and the street scene uses PSX Style Urban Stacked Pack by valsekamerplant. Scene setup, interaction logic, UI, game flow, lighting, and Godot implementation are my work.
+
+For Freedom in Rot: Prologue, third-party assets, music, and sound effects are credited inside the game.
 
 ---
 
